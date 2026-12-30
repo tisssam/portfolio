@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tissam’s portfolio</title>
+<meta name="claude:search" content="Portfolio of Tissam, graphic designer and cybersecurity engineer, as a ring binder you flip through. Turn the pages by dragging, clicking or with the arrow keys: a folder with the title at the top, then about, design projects, cyber projects and contact. Black desk, grey folder, ivory paper, pixel script titles, clipped prints. A flipbook or scrapbook portfolio.">
+<meta name="description" content="Tissam, graphic and UI/UX designer and cybersecurity engineer in Paris.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23cdc7bc'/%3E%3Ctext x='16' y='24' font-family='Georgia,serif' font-style='italic' font-size='24' text-anchor='middle' fill='%23231d20'%3ET%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="hero">
+    <img class="lace" src="images/lace.webp" alt="">
+    <div class="folder"><span><em>Graphic designer &amp; cybersecurity engineer</em></span></div>
+    <div class="sheet-a"><p>Designed by Tissam</p></div>
+    <div class="sheet-b">
+      <h1><img src="images/t-hero.png" alt="Portfolio"></h1>
+      <b>2026</b><p><span>@tissam</span><span id="mail"></span></p>
+    </div>
+    <div class="photo print clip"><img src="images/portrait.webp" alt="Portrait of Tissam"></div>
+  </div>
+</header>
+<section id="carnet">
+<main id="stage" aria-label="Portfolio, a book you can flip through">
+  <div id="book">
+    <i class="loose a"></i><i class="loose b"></i>
+    <div id="sheets"></div>
+    <div id="rings" aria-hidden="true"></div>
+  </div>
+</main>
+<nav aria-label="Pages">
+  <button id="home">About me</button>
+  <button id="prev" aria-label="Previous page">←</button>
+  <button id="toc" aria-label="Go to the contents"><span id="where" aria-live="polite">Portfolio</span></button>
+  <button id="next" aria-label="Next page">→</button>
+</nav>
+</section>
+<dialog id="zoom" aria-label="Enlarged image"><img alt=""></dialog>
+<script src="content.js"></script>
+<script src="book.js"></script>
+</body>
+</html>
